@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMPÚLSATE: El Código de las 5 Lucas | Meta Ads desde $5.000 al día</title>
+<meta name="description" content="Aprende a lanzar tu primera campaña en Meta Ads con solo $5.000 al día y recibe mensajes de clientes reales por WhatsApp. Sin experiencia previa, sin agencia, sin complicaciones técnicas.">
+<link rel="canonical" href="https://tudominio.cl/impulsate">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="IMPÚLSATE: El Código de las 5 Lucas">
+<meta property="og:description" content="Aprende a lanzar tu primera campaña en Meta Ads con solo $5.000 al día y recibe mensajes de clientes reales por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522125670776-3c7abb882bc2?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://tudominio.cl/impulsate">
+<meta property="og:locale" content="es_CL">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IMPÚLSATE: El Código de las 5 Lucas">
+<meta name="twitter:description" content="Meta Ads desde $5.000 al día. Recibe clientes reales por WhatsApp.">
+<meta name="twitter:image" content="https://tudominio.cl/og-impulsate.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "IMPÚLSATE: El Código de las 5 Lucas",
+  "description": "Guía paso a paso, videos y grupo privado de soporte para lanzar campañas de Meta Ads desde $5.000 CLP al día y recibir clientes por WhatsApp.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "CLP",
+    "price": "12990",
+    "availability": "https://schema.org/InStock",
+    "url": "https://tudominio.cl/impulsate"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --bg:#050816;
+    --ink:#f8fafc;
+    --muted:#94a3b8;
+    --muted-2:#cbd5e1;
+    --panel:#0b1022;
+    --panel-2:rgba(15,23,42,.65);
+    --border:rgba(148,163,184,.22);
+    --orange:#f97316;
+    --orange-2:#f59e0b;
+    --orange-soft:rgba(249,115,22,.25);
+    --red:#dc2626;
+    --green:#10b981;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html{ background:var(--bg); }
+
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:inherit; }
+
+  img{ max-width:100%; display:block; }
+
+  .skip-link{
+    position:absolute;
+    left:-9999px;
+    top:0;
+    z-index:100;
+    background:var(--orange);
+    color:#0b0f19;
+    padding:12px 18px;
+    font-weight:800;
+    border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{ left:0; }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible{
+    outline:2px solid var(--orange);
+    outline-offset:2px;
+  }
+
+  .imp-page{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 20px 72px;
+  }
+
+  /* Urgency bar */
+  .imp-urgency-bar{
+    position:sticky;
+    top:0;
+    z-index:50;
+    min-height:82px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-bottom:1px solid rgba(239,68,68,.25);
+    background:linear-gradient(135deg,var(--red),#991b1b);
+  }
+  .imp-urgency-inner{
+    max-width:720px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+    padding:10px 20px;
+    text-align:center;
+  }
+  .imp-urgency-inner p{
+    margin:0;
+    font-weight:800;
+    font-size:13px;
+    line-height:1.25;
+    color:#fff;
+  }
+  .imp-timer{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:24px;
+    padding:0 10px;
+    border-radius:6px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+    font-weight:800;
+    font-size:11px;
+    letter-spacing:.8px;
+    color:#facc15;
+    border:1px solid rgba(250,204,21,.25);
+    background:rgba(120,40,15,.65);
+  }
+
+  /* Scroll reveal */
+  .reveal{
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .7s ease, transform .7s ease;
+    will-change:opacity, transform;
+  }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+  .reveal-delay-1.is-visible{ transition-delay:.08s; }
+  .reveal-delay-2.is-visible{ transition-delay:.16s; }
+  .reveal-delay-3.is-visible{ transition-delay:.24s; }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1; transform:none; transition:none; }
+  }
+
+  /* Hero */
+  .imp-hero{ padding:40px 0 12px; text-align:center; }
+
+  .imp-hero-grid{
+    display:grid;
+    gap:32px;
+    align-items:center;
+    text-align:center;
+  }
+  @media (min-width:900px){
+    .imp-hero-grid{
+      grid-template-columns:1.1fr .9fr;
+      text-align:left;
+    }
+    .imp-hero-grid .imp-hero-col-text{ order:1; }
+    .imp-hero-grid .imp-hero-col-visual{ order:2; }
+  }
+
+  .imp-hero-visual{ position:relative; max-width:320px; margin:0 auto; }
+  .imp-hero-image{
+    width:100%;
+    max-width:320px;
+    margin:0 auto;
+    display:block;
+    border-radius:24px;
+    border:1px solid var(--border);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+    aspect-ratio:1/1;
+    object-fit:cover;
+  }
+  .imp-hero-float{
+    position:absolute;
+    bottom:16px;
+    left:16px;
+    right:16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 14px;
+    border-radius:14px;
+    background:rgba(5,8,22,.85);
+    backdrop-filter:blur(6px);
+    border:1px solid rgba(52,211,153,.35);
+  }
+  .imp-hero-float-dot{
+    width:10px; height:10px; border-radius:50%;
+    background:#34d399;
+    box-shadow:0 0 0 4px rgba(52,211,153,.18);
+    flex:none;
+  }
+  .imp-hero-float p{
+    margin:0;
+    font-size:12px;
+    line-height:1.4;
+    color:#e2e8f0;
+  }
+  .imp-hero-float strong{ color:#34d399; }
+
+  @media (max-width:899px){
+    .imp-hero-visual{ max-width:300px; }
+    .imp-hero-image{ aspect-ratio:4/5; max-width:300px; margin:0 auto; }
+  }
+
+  /* Section visuals (image + text side by side) */
+  .imp-media-row{
+    display:grid;
+    gap:28px;
+    align-items:center;
+  }
+  @media (min-width:900px){
+    .imp-media-row{ grid-template-columns:1fr 1fr; }
+    .imp-media-row.imp-media-reverse .imp-media-image{ order:2; }
+    .imp-media-row.imp-media-reverse .imp-media-text{ order:1; }
+  }
+  .imp-media-image img{
+    width:100%;
+    border-radius:20px;
+    border:1px solid var(--border);
+    box-shadow:0 18px 45px rgba(0,0,0,.4);
+    aspect-ratio:4/3;
+    object-fit:cover;
+  }
+  .imp-media-text{ text-align:left; }
+  .imp-media-text .imp-story-card{ margin:0; }
+  .imp-media-text .imp-audience-grid,
+  .imp-media-text .imp-compare-grid{ grid-template-columns:1fr; }
+
+  .imp-badge, .imp-badge-small{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    padding:6px 12px;
+    border-radius:999px;
+    background:rgba(249,115,22,.10);
+    border:1px solid var(--orange-soft);
+    color:#fb923c;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+  }
+  .imp-badge{ margin-bottom:20px; }
+
+  .imp-hero h1{
+    margin:0 0 14px;
+    font-weight:900;
+    font-size:31px;
+    line-height:1.15;
+    letter-spacing:-.5px;
+  }
+  @media (min-width:768px){
+    .imp-hero h1{ font-size:52px; line-height:1.1; letter-spacing:-1px; }
+  }
+
+  .imp-hero-subtitle{
+    color:var(--muted-2);
+    font-size:15px;
+    line-height:1.5;
+    max-width:640px;
+    margin:0 auto 16px;
+    font-weight:600;
+  }
+  @media (min-width:768px){
+    .imp-hero-subtitle{ font-size:18px; }
+  }
+
+  .imp-hero-note{
+    display:inline-block;
+    margin:0 auto 20px;
+    padding:10px 14px;
+    border-radius:12px;
+    border:1px solid var(--orange-soft);
+    background:rgba(15,23,42,.60);
+    color:#fb923c;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+    font-size:12px;
+    line-height:1.5;
+  }
+
+  .imp-hero-text{
+    max-width:760px;
+    margin:0 auto 28px;
+    color:var(--muted-2);
+    font-size:15px;
+    line-height:1.6;
+  }
+  @media (min-width:768px){
+    .imp-hero-text{ font-size:18px; }
+  }
+
+  .imp-cta-row{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    margin-bottom:36px;
+  }
+
+  .imp-stats{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    background:rgba(15,23,42,.40);
+    border:1px solid rgba(15,23,42,.60);
+    border-radius:16px;
+    padding:18px;
+  }
+  @media (min-width:768px){
+    .imp-stats{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  }
+  .imp-stat{ text-align:center; padding:10px; }
+  .imp-stat strong{
+    display:block;
+    font-size:clamp(24px,4vw,32px);
+    line-height:1.1;
+    color:var(--orange);
+  }
+  .imp-stat span{
+    display:block;
+    margin-top:6px;
+    font-size:11px;
+    letter-spacing:.6px;
+    color:var(--muted);
+    text-transform:uppercase;
+  }
+
+  .imp-section{ margin-top:64px; }
+
+  .imp-section h2{
+    margin:0 0 14px;
+    font-weight:900;
+    font-size:clamp(26px,4vw,38px);
+    line-height:1.2;
+    text-align:center;
+  }
+
+  .imp-section-inner{
+    width:92%;
+    max-width:820px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .imp-section-header{
+    text-align:center;
+    max-width:760px;
+    margin:0 auto 24px;
+    color:var(--muted);
+  }
+  .imp-section-header p{ margin:0; color:var(--muted-2); }
+
+  /* Story */
+  .imp-story-card{
+    background:var(--panel);
+    border:1px solid rgba(249,115,22,.35);
+    border-radius:20px;
+    padding:22px;
+    color:var(--muted-2);
+    font-size:16px;
+    line-height:1.65;
+    text-align:left;
+  }
+  @media (min-width:768px){
+    .imp-story-card{ padding:32px; font-size:18px; }
+  }
+  .imp-story-card p{ margin:0 0 12px; }
+  .imp-story-card p:last-child{ margin-bottom:0; }
+  .imp-story-highlight{ color:var(--orange); font-weight:800; }
+
+  /* Compare */
+  .imp-compare-grid{
+    display:grid;
+    gap:20px;
+    text-align:left;
+  }
+  @media (min-width:768px){
+    .imp-compare-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .imp-compare-card{
+    border-radius:18px;
+    padding:20px;
+    border:1px solid var(--border);
+    background:var(--panel-2);
+  }
+  .imp-compare-card h3{ margin:0 0 12px; font-size:16px; }
+  .imp-compare-card ul{
+    margin:0;
+    padding-left:0;
+    list-style:none;
+    color:#e2e8f0;
+    font-size:14px;
+    line-height:1.7;
+  }
+  .imp-compare-card ul li{ padding-left:26px; position:relative; margin-bottom:6px; }
+  .imp-bad{ border-color:rgba(239,68,68,.35); }
+  .imp-bad ul li::before{ content:"✕"; position:absolute; left:0; color:#f87171; font-weight:800; }
+  .imp-good{ border-color:rgba(16,185,129,.35); }
+  .imp-good ul li::before{ content:"✓"; position:absolute; left:0; color:#34d399; font-weight:800; }
+
+  .imp-no-need{
+    margin-top:22px;
+    text-align:center;
+    padding:22px 16px;
+    border:1px solid var(--border);
+    border-radius:18px;
+    background:rgba(15,23,42,.40);
+  }
+  .imp-no-need p{
+    margin:0 0 12px;
+    font-size:12px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .imp-no-need div{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+  }
+  .imp-no-need span, .imp-summary-chips span{
+    display:inline-block;
+    padding:9px 14px;
+    border-radius:999px;
+    background:#020617;
+    border:1px solid #1e293b;
+    color:#e2e8f0;
+    font-size:13px;
+    line-height:18px;
+  }
+
+  /* Calculator */
+  .imp-calculator .imp-calc-header{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 18px;
+  }
+  .imp-calc-header p{ margin:0; color:var(--muted-2); }
+
+  .imp-calc-inputs{
+    display:grid;
+    gap:14px;
+    margin:18px 0;
+  }
+  @media (min-width:768px){
+    .imp-calc-inputs{ grid-template-columns:repeat(3,1fr); }
+  }
+  .imp-input-card{
+    background:rgba(2,6,23,.40);
+    border:1px solid rgba(15,23,42,.80);
+    border-radius:16px;
+    padding:16px;
+    text-align:left;
+  }
+  .imp-input-card label{
+    display:block;
+    font-size:10px;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+    margin:0 0 8px;
+  }
+  .imp-input-wrap{ display:flex; align-items:center; gap:8px; }
+  .imp-input-wrap span{ color:var(--muted-2); font-weight:700; }
+  .imp-input-card input{
+    flex:1 1 auto;
+    width:100%;
+    background:#0f172a;
+    border:1px solid #1e293b;
+    color:#fff;
+    border-radius:12px;
+    padding:12px 14px;
+    font-weight:700;
+    font-size:16px;
+  }
+  .imp-input-card small{ display:block; margin-top:6px; color:#64748b; font-size:10px; }
+
+  .imp-result-card{
+    max-width:680px;
+    margin:0 auto;
+    padding:20px;
+    border-radius:18px;
+    background:rgba(2,6,23,.55);
+    border:1px solid rgba(249,115,22,.35);
+    text-align:center;
+  }
+  .imp-result-label{
+    display:inline-block;
+    margin-bottom:10px;
+    padding:6px 10px;
+    border-radius:999px;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:#fb923c;
+    border:1px solid rgba(249,115,22,.25);
+    background:rgba(249,115,22,.08);
+  }
+  .imp-result-number{
+    font-size:clamp(28px,6vw,44px);
+    font-weight:900;
+    line-height:1.1;
+    color:var(--orange);
+  }
+  .imp-result-text{ margin-top:10px; color:var(--muted-2); font-size:14px; line-height:1.55; }
+  .imp-disclaimer{ margin-top:14px; color:#64748b; font-size:11px; font-style:italic; text-align:center; }
+
+  /* Feature cards (qué incluye) */
+  .imp-three-cols, .imp-bonus-grid{
+    display:grid;
+    gap:14px;
+    margin:20px 0;
+    text-align:left;
+  }
+  @media (min-width:768px){
+    .imp-three-cols, .imp-bonus-grid{ grid-template-columns:repeat(3,1fr); }
+  }
+  .imp-card, .imp-bonus-card{
+    border-radius:18px;
+    padding:20px;
+    border:1px solid var(--border);
+    background:var(--panel-2);
+  }
+  .imp-card-icon{ font-size:28px; margin-bottom:10px; }
+  .imp-card h3, .imp-bonus-card h3{ margin:0 0 10px; font-size:16px; }
+  .imp-card ul{
+    margin:0;
+    padding-left:0;
+    list-style:none;
+    color:#e2e8f0;
+    font-size:14px;
+    line-height:1.7;
+  }
+  .imp-card ul li{ padding-left:20px; position:relative; margin-bottom:4px; }
+  .imp-card ul li::before{ content:"→"; position:absolute; left:0; color:var(--orange); }
+
+  .imp-bonus-card{ border-color:rgba(249,115,22,.25); }
+  .imp-bonus-card h3{ color:var(--orange); font-size:15px; }
+  .imp-bonus-card p{ margin:0; color:var(--muted); font-size:13px; line-height:1.55; }
+
+  /* WhatsApp chat comparison */
+  .imp-chat-grid{
+    display:grid;
+    gap:20px;
+  }
+  @media (min-width:768px){
+    .imp-chat-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .imp-chat-card{
+    border-radius:18px;
+    padding:18px;
+    border:1px solid var(--border);
+    background:var(--panel-2);
+    text-align:left;
+  }
+  .imp-chat-bad{ border-color:rgba(239,68,68,.35); }
+  .imp-chat-good{ border-color:rgba(16,185,129,.35); }
+  .imp-chat-card h3{
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin:0 0 14px;
+  }
+  .imp-bubble{
+    border-radius:14px;
+    padding:10px 14px;
+    font-size:14px;
+    line-height:1.5;
+    margin-bottom:8px;
+    max-width:90%;
+  }
+  .imp-bubble-in{ background:#1e293b; color:#e2e8f0; }
+  .imp-bubble-out-bad{ background:#3f1d1d; color:#fecaca; margin-left:auto; }
+  .imp-bubble-out-good{ background:#0f3d2e; color:#a7f3d0; margin-left:auto; }
+  .imp-note{ font-size:12px!important; color:#64748b!important; font-style:italic; margin-top:8px; }
+
+  /* Para quién es */
+  .imp-audience-grid{
+    display:grid;
+    gap:20px;
+    text-align:left;
+  }
+  @media (min-width:768px){
+    .imp-audience-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .imp-audience-card{
+    border-radius:18px;
+    padding:20px;
+    border:1px solid var(--border);
+    background:var(--panel-2);
+  }
+  .imp-audience-card h3{ margin:0 0 12px; font-size:16px; }
+  .imp-audience-card ul{
+    margin:0;
+    padding-left:0;
+    list-style:none;
+    color:#e2e8f0;
+    font-size:14px;
+    line-height:1.7;
+  }
+  .imp-audience-card ul li{ padding-left:26px; position:relative; margin-bottom:6px; }
+  .imp-audience-yes{ border-color:rgba(16,185,129,.35); }
+  .imp-audience-yes ul li::before{ content:"✓"; position:absolute; left:0; color:#34d399; font-weight:800; }
+  .imp-audience-no{ border-color:rgba(239,68,68,.35); }
+  .imp-audience-no ul li::before{ content:"✕"; position:absolute; left:0; color:#f87171; font-weight:800; }
+
+  /* Final CTA */
+  .imp-final-cta{
+    text-align:center;
+    padding:40px 20px;
+    border:1px solid rgba(249,115,22,.25);
+    border-radius:24px;
+    background:rgba(15,23,42,.60);
+  }
+  .imp-price-list{
+    list-style:none;
+    margin:0 auto 16px;
+    padding:0;
+    color:#e2e8f0;
+    line-height:1.6;
+    max-width:360px;
+    text-align:left;
+  }
+  .imp-price-list li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:6px 0;
+    font-size:14px;
+  }
+  .imp-price-list li::before{ content:"✓"; color:#34d399; font-weight:800; }
+
+  .imp-launch-offer{
+    display:inline-block;
+    margin:10px 0;
+    padding:8px 12px;
+    border:1px solid var(--orange-soft);
+    border-radius:12px;
+    color:#fb923c;
+    background:rgba(249,115,22,.08);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+  }
+
+  .imp-final-price{ margin:10px 0 20px; text-align:center; }
+  .imp-final-price .imp-strike{
+    text-decoration:line-through;
+    color:var(--muted);
+    font-size:16px;
+    margin-right:8px;
+  }
+  .imp-final-price strong{
+    display:block;
+    font-size:clamp(32px,5vw,48px);
+    font-weight:900;
+    color:var(--orange);
+  }
+  .imp-final-price em{
+    font-style:normal;
+    display:block;
+    margin-top:6px;
+    color:var(--muted);
+    font-size:13px;
+  }
+
+  .imp-summary-chips{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    margin:16px 0;
+  }
+
+  .imp-legal-note{
+    margin-top:16px;
+    color:#475569;
+    font-size:11px;
+    font-style:italic;
+  }
+
+  .imp-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:16px 28px;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:800;
+    font-size:15px;
+    color:#fff;
+    background:transparent;
+    border:1px solid var(--orange-soft);
+    margin-top:16px;
+    text-align:center;
+    cursor:pointer;
+  }
+  .imp-btn-main{
+    background:linear-gradient(135deg,var(--orange),var(--orange-2));
+    color:#0b0f19;
+    border-color:transparent;
+  }
+
+  footer.imp-footer{
+    max-width:1120px;
+    margin:56px auto 0;
+    padding:24px 20px 0;
+    border-top:1px solid var(--border);
+    color:#64748b;
+    font-size:12px;
+    line-height:1.6;
+    text-align:center;
+  }
+
+  @media (max-width:767px){
+    .imp-btn{ width:100%; }
+    .imp-price-list li{ font-size:14px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+<section class="imp-urgency-bar" role="region" aria-label="Oferta por tiempo limitado">
+  <div class="imp-urgency-inner">
+    <p>Lanza campañas desde $5.000 diarios y recibe ventas reales por WhatsApp · Oferta de lanzamiento disponible por tiempo limitado</p>
+    <span class="imp-timer" id="imp-timer" aria-live="polite">00:15:00</span>
+  </div>
+</section>
+
+<div class="imp-page">
+  <main id="main-content">
+
+    <header class="imp-hero">
+      <div class="imp-hero-grid">
+        <div class="imp-hero-col-text">
+          <span class="imp-badge">Acceso inmediato</span>
+          <h1>Aprende a lanzar tu primera campaña en Meta Ads con solo $5.000 al día y recibe mensajes de clientes reales por WhatsApp</h1>
+          <p class="imp-hero-subtitle">Sin experiencia previa. Sin agencia. Sin complicaciones técnicas.</p>
+          <p class="imp-hero-note">Presupuesto mínimo: $5.000 CLP al día · Acceso instantáneo · Un solo pago</p>
+          <p class="imp-hero-text">Miles de emprendedores chilenos ya están atrayendo clientes con Meta Ads. El problema no es el presupuesto, es no saber cómo hacerlo. Eso es exactamente lo que resuelve IMPÚLSATE.</p>
+
+          <div class="imp-cta-row">
+            <a href="#comprar" class="imp-btn imp-btn-main">Quiero mi acceso ahora</a>
+          </div>
+        </div>
+
+        <div class="imp-hero-col-visual imp-hero-visual">
+          <img
+            class="imp-hero-image"
+            src="https://images.unsplash.com/photo-1522125670776-3c7abb882bc2?auto=format&fit=crop&w=900&h=900&q=80"
+            alt="Emprendedora revisando su celular, respondiendo mensajes de clientes por WhatsApp"
+            width="900" height="900" fetchpriority="high">
+          <div class="imp-hero-float">
+            <span class="imp-hero-float-dot" aria-hidden="true"></span>
+            <p><strong>Nuevo mensaje</strong> · "Hola! Vi tu anuncio, ¿tienes stock?"</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="imp-stats reveal" role="list" aria-label="Métricas clave">
+        <div class="imp-stat" role="listitem"><strong>$5.000</strong><span>Presupuesto mínimo al día</span></div>
+        <div class="imp-stat" role="listitem"><strong>48 hrs</strong><span>Para tener tu campaña activa</span></div>
+        <div class="imp-stat" role="listitem"><strong>100%</strong><span>Enfocado en WhatsApp</span></div>
+        <div class="imp-stat" role="listitem"><strong>1 pago</strong><span>Sin mensualidades</span></div>
+      </div>
+    </header>
+
+    <section class="imp-section reveal" aria-labelledby="historia-h2">
+      <h2 id="historia-h2">Cuando empecé, tampoco sabía cómo llegar a más personas</h2>
+      <div class="imp-media-row">
+        <div class="imp-media-image">
+          <img
+            src="https://images.unsplash.com/photo-1488509082528-cefbba5ad692?auto=format&fit=crop&crop=faces,entropy&w=800&h=600&q=80"
+            alt="Persona usando su smartphone para gestionar su negocio y responder clientes"
+            width="800" height="600" loading="lazy">
+        </div>
+        <div class="imp-media-text">
+          <div class="imp-story-card">
+            <p>Cuando comencé a vender por redes sociales, no tenía idea cómo llegar a más personas. Publicaba todos los días, pero nadie compraba.</p>
+            <p>Pensaba que necesitaba mucho dinero para hacer publicidad. Que era solo para empresas grandes. Que yo no podía hacer eso.</p>
+            <p><span class="imp-story-highlight">Estaba equivocado.</span></p>
+            <p>Descubrí que con $5.000 al día puedes mostrar tu producto o servicio a cientos de personas que realmente podrían comprarte.</p>
+            <p>No necesitas ser experto en tecnología. No necesitas contratar a nadie. Solo necesitas saber exactamente qué hacer, paso a paso.</p>
+            <p><span class="imp-story-highlight">Eso es lo que encontrarás en IMPÚLSATE.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section reveal" aria-labelledby="comparacion-h2">
+      <h2 id="comparacion-h2">El antes y el después de IMPÚLSATE</h2>
+      <div class="imp-compare-grid">
+        <div class="imp-compare-card imp-bad">
+          <h3>Sin IMPÚLSATE</h3>
+          <ul>
+            <li>Publicas sin que nadie te vea</li>
+            <li>No sabes cómo llegar a tu cliente ideal</li>
+            <li>Gastas tiempo sin resultados</li>
+            <li>Dependes de que alguien te recomiende</li>
+            <li>No sabes cuánto invertir ni cómo hacerlo</li>
+          </ul>
+        </div>
+        <div class="imp-compare-card imp-good">
+          <h3>Con IMPÚLSATE</h3>
+          <ul>
+            <li>Apareces frente a personas que sí quieren comprar</li>
+            <li>Configuras tu campaña tú mismo paso a paso</li>
+            <li>Recibes mensajes por WhatsApp de clientes reales</li>
+            <li>Controlas cuánto gastas cada día</li>
+            <li>Sabes exactamente qué hacer desde el primer día</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="imp-no-need">
+        <p>No necesitas</p>
+        <div>
+          <span>Experiencia previa en publicidad</span>
+          <span>Contratar una agencia</span>
+          <span>Tener miles de seguidores</span>
+          <span>Saber de tecnología</span>
+          <span>Gran presupuesto</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section imp-calculator reveal" aria-labelledby="calc-h2">
+      <div class="imp-calc-header">
+        <h2 id="calc-h2">Calcula tu potencial con 5 lucas al día</h2>
+        <p>Ingresa tu presupuesto, cuántos días quieres correr la campaña y cuánto vale lo que vendes. Te mostramos un estimado de lo que podrías generar.</p>
+      </div>
+
+      <div class="imp-calc-inputs">
+        <div class="imp-input-card">
+          <label for="imp-budget">Presupuesto diario (CLP)</label>
+          <div class="imp-input-wrap">
+            <span>$</span>
+            <input type="number" id="imp-budget" inputmode="numeric" min="0" value="5000" aria-describedby="imp-budget-hint">
+          </div>
+          <small id="imp-budget-hint">Mínimo recomendado: $5.000</small>
+        </div>
+        <div class="imp-input-card">
+          <label for="imp-days">Días de campaña</label>
+          <div class="imp-input-wrap">
+            <input type="number" id="imp-days" inputmode="numeric" min="0" value="30">
+          </div>
+          <small>Ej: 30 días de campaña activa</small>
+        </div>
+        <div class="imp-input-card">
+          <label for="imp-ticket">Ticket promedio (CLP)</label>
+          <div class="imp-input-wrap">
+            <span>$</span>
+            <input type="number" id="imp-ticket" inputmode="numeric" min="0" value="15000">
+          </div>
+          <small>Cuánto vale en promedio lo que vendes</small>
+        </div>
+      </div>
+
+      <div class="imp-result-card">
+        <span class="imp-result-label">Potencial estimado de ventas</span>
+        <div class="imp-result-number" id="imp-calc-result" aria-live="polite">-</div>
+        <p class="imp-result-text">Rango estimado de ingresos según tu presupuesto, días activos y ticket promedio.</p>
+      </div>
+      <p class="imp-disclaimer">Este es un estimado referencial. Los resultados reales dependen de tu producto, oferta, contenido y seguimiento.</p>
+    </section>
+
+    <section class="imp-section reveal" aria-labelledby="incluye-h2">
+      <h2 id="incluye-h2">Qué incluye IMPÚLSATE</h2>
+      <div class="imp-three-cols">
+        <div class="imp-card reveal">
+          <div class="imp-card-icon" aria-hidden="true">📄</div>
+          <h3>Guía PDF paso a paso</h3>
+          <ul>
+            <li>Cómo crear tu cuenta publicitaria</li>
+            <li>Cómo definir tu público objetivo</li>
+            <li>Cómo crear el anuncio correcto</li>
+            <li>Cómo configurar el botón de WhatsApp</li>
+            <li>Cómo leer los resultados básicos</li>
+          </ul>
+        </div>
+        <div class="imp-card reveal reveal-delay-1">
+          <div class="imp-card-icon" aria-hidden="true">🎬</div>
+          <h3>Videos explicativos</h3>
+          <ul>
+            <li>Pantalla completa de cada paso</li>
+            <li>Configuración real desde cero</li>
+            <li>Sin tecnicismos</li>
+            <li>Puedes verlos a tu ritmo</li>
+          </ul>
+        </div>
+        <div class="imp-card reveal reveal-delay-2">
+          <div class="imp-card-icon" aria-hidden="true">💬</div>
+          <h3>Grupo privado de soporte</h3>
+          <ul>
+            <li>Resuelve dudas con otros emprendedores</li>
+            <li>Comparte tus primeros resultados</li>
+            <li>Acceso directo a actualizaciones</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section reveal" aria-labelledby="bonos-h2">
+      <h2 id="bonos-h2">Bonos incluidos gratis</h2>
+      <div class="imp-bonus-grid">
+        <div class="imp-bonus-card reveal">
+          <h3>Bono 1 · Mensajes que venden</h3>
+          <p>10 ejemplos de respuestas por WhatsApp para convertir consultas en ventas. Cópialo y úsalo desde el primer día.</p>
+        </div>
+        <div class="imp-bonus-card reveal reveal-delay-1">
+          <h3>Bono 2 · Mini guía de contenido</h3>
+          <p>Qué publicar en tu perfil para que las personas que lleguen por el anuncio confíen en ti y den el paso.</p>
+        </div>
+        <div class="imp-bonus-card reveal reveal-delay-2">
+          <h3>Bono 3 · Checklist de lanzamiento</h3>
+          <p>Todo lo que debes revisar antes de activar tu campaña para no desperdiciar presupuesto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section reveal" aria-labelledby="chat-h2">
+      <h2 id="chat-h2">La diferencia está en cómo respondes</h2>
+      <div class="imp-chat-grid">
+        <div class="imp-chat-card imp-chat-bad">
+          <h3>Así NO se responde</h3>
+          <div class="imp-bubble imp-bubble-in">Hola, vi tu anuncio</div>
+          <div class="imp-bubble imp-bubble-out-bad">Hola! ¿En qué te puedo ayudar?</div>
+          <p class="imp-note">Respuesta genérica que no genera confianza ni avanza la venta</p>
+        </div>
+        <div class="imp-chat-card imp-chat-good">
+          <h3>Así SÍ se responde</h3>
+          <div class="imp-bubble imp-bubble-in">Hola, vi tu anuncio</div>
+          <div class="imp-bubble imp-bubble-out-good">Hola! Me alegra que hayas escrito. Te cuento exactamente cómo funciona y qué incluye. ¿Tienes 2 minutos?</div>
+          <p class="imp-note">Respuesta que genera confianza y abre la conversación</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section reveal" aria-labelledby="quien-h2">
+      <h2 id="quien-h2">Para quién es IMPÚLSATE</h2>
+      <div class="imp-media-row imp-media-reverse">
+        <div class="imp-media-image">
+          <img
+            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&crop=faces,entropy&w=800&h=600&q=80"
+            alt="Emprendedora sosteniendo bolsas de su tienda, lista para despachar pedidos"
+            width="800" height="600" loading="lazy">
+        </div>
+        <div class="imp-media-text">
+          <div class="imp-audience-grid">
+            <div class="imp-audience-card imp-audience-yes">
+              <h3>Esto es para ti si:</h3>
+              <ul>
+                <li>Vendes productos o servicios</li>
+                <li>Quieres atraer más mensajes por WhatsApp</li>
+                <li>Tienes poco presupuesto para comenzar</li>
+                <li>No sabes configurar Meta Ads</li>
+                <li>Quieres una guía simple y práctica</li>
+              </ul>
+            </div>
+            <div class="imp-audience-card imp-audience-no">
+              <h3>Esto no es para ti si:</h3>
+              <ul>
+                <li>Buscas resultados mágicos sin implementar</li>
+                <li>No quieres responder mensajes</li>
+                <li>No tienes una oferta clara</li>
+                <li>No estás dispuesto a probar y ajustar</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="imp-section reveal" id="comprar" aria-labelledby="cta-h2">
+      <div class="imp-final-cta">
+        <h2 id="cta-h2">Empieza hoy con El Código de las 5 Lucas</h2>
+        <p class="imp-result-text">Accede a la guía PDF, videos paso a paso, grupo privado de soporte y todos los bonos gratis por un pago único.</p>
+
+        <ul class="imp-price-list">
+          <li>Guía PDF</li>
+          <li>Videos paso a paso</li>
+          <li>Grupo privado de WhatsApp</li>
+          <li>Bonos gratis (mensajes, contenido y checklist)</li>
+        </ul>
+
+        <span class="imp-launch-offer">Precio de lanzamiento</span>
+
+        <div class="imp-final-price">
+          <span><span class="imp-strike">$29.990 CLP</span> $12.990 CLP</span>
+          <strong>$12.990 CLP</strong>
+          <em>Pago único · Acceso instantáneo · Sin mensualidades</em>
+        </div>
+
+        <a href="#" class="imp-btn imp-btn-main">Quiero mi acceso ahora</a>
+
+        <p class="imp-legal-note">Los resultados pueden variar según tu producto, oferta, contenido, presupuesto y seguimiento.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="imp-footer">
+    <p>IMPÚLSATE es un producto digital de uso personal. Una vez realizada la compra no se aceptan devoluciones. Los resultados dependen del esfuerzo, producto y mercado de cada persona. Este producto no garantiza ingresos específicos.</p>
+    <p>&copy; <span id="imp-year"></span> IMPÚLSATE. Todos los derechos reservados.</p>
+  </footer>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('imp-year').textContent = new Date().getFullYear();
+
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var revealEls = document.querySelectorAll('.reveal');
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+    } else {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+
+      revealEls.forEach(function (el) { revealObserver.observe(el); });
+    }
+
+    var endTime = new Date();
+    endTime.setMinutes(endTime.getMinutes() + 15);
+
+    function updateTimer() {
+      var now = new Date();
+      var diff = Math.max(0, endTime - now);
+      var h = Math.floor(diff / 3600000);
+      var m = Math.floor((diff % 3600000) / 60000);
+      var s = Math.floor((diff % 60000) / 1000);
+      var el = document.getElementById('imp-timer');
+      if (el) {
+        el.textContent =
+          String(h).padStart(2, '0') + ':' +
+          String(m).padStart(2, '0') + ':' +
+          String(s).padStart(2, '0');
+      }
+      setTimeout(updateTimer, 1000);
+    }
+    updateTimer();
+
+    var inputIds = ['imp-budget', 'imp-days', 'imp-ticket'];
+    inputIds.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener('input', calcResult);
+    });
+
+    function calcResult() {
+      var budget = parseFloat(document.getElementById('imp-budget').value) || 0;
+      var days = parseFloat(document.getElementById('imp-days').value) || 0;
+      var ticket = parseFloat(document.getElementById('imp-ticket').value) || 0;
+      var result = document.getElementById('imp-calc-result');
+      if (!result) return;
+
+      if (budget <= 0 || days <= 0 || ticket <= 0) {
+        result.textContent = '-';
+        return;
+      }
+
+      var total = budget * days;
+      var minSales = Math.max(1, Math.floor((total / ticket) * 0.5));
+      var maxSales = Math.max(2, Math.floor((total / ticket) * 1.5));
+      var minRev = (minSales * ticket).toLocaleString('es-CL');
+      var maxRev = (maxSales * ticket).toLocaleString('es-CL');
+      result.textContent = '$' + minRev + ' - $' + maxRev + ' CLP';
+    }
+    calcResult();
+  });
+</script>
+</body>
+</html>
